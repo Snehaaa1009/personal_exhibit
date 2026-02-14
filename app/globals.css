@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7eee2;
+  --foreground: #231a13;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-playfair);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: radial-gradient(circle at top, #fdf7ee 0%, #f7eee2 40%, #e9d6c3 100%);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+.font-serif {
+  font-family: var(--font-playfair), "Times New Roman", serif;
+}
